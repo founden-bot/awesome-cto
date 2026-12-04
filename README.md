@@ -50,6 +50,7 @@ A curated and **opinionated** list of resources for [Chief Technology Officers a
 
 ## Hiring
 
+ * [BestEOR.co](https://besteor.co) - Source-cited comparison of 93 Employer of Record (EOR) providers and 139-country hiring costs for international engineering teams
  * [The Guerrilla Guide to Interviewing](https://www.joelonsoftware.com/2006/10/25/the-guerrilla-guide-to-interviewing-version-30/) - Joel Spolsky *(StackOverflow co-founder)*
  * [The Joel Test: 12 Steps to Better Code](https://www.joelonsoftware.com/2000/08/09/the-joel-test-12-steps-to-better-code/) - Joel Spolsky
  * [Why Can't Programmers.. Program?](https://blog.codinghorror.com/why-cant-programmers-program/) - Jeff Atwood *(StackOverflow co-founder)*
