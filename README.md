@@ -257,6 +257,7 @@ A curated and **opinionated** list of resources for [Chief Technology Officers a
  * [Lean Canvas](https://leanstack.com/leancanvas) + [Miro template](https://miro.com/templates/lean-canvas/)
  * [Open Source Pitch Deck Templates for Figma](https://www.figmafinder.com/figma-pitch-deck)
  * [List of startups that had successful pivots](https://github.com/fikrikarim/companies-with-successful-pivot) *(GitHub)*
+ * [StartupPerks Startup Credits & Perks Catalog](https://startupperks.co/collections) - Source-cited catalog of 3,200+ startup cloud, AI/GPU, banking, payroll, and SaaS credit programs with cohort collections and renewal calculators
  
 
 ## Due Diligence
